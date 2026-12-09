@@ -74,4 +74,4 @@ The improved agent scores 29% higher on average and reaches the 2048 tile about 
 
 ## Code
 * `Code/` — v1, the original 2048 game logic and TensorFlow notebooks.
-* `Code/PyTorch (mine)/` — v2: vectorized NumPy game engine, PyTorch agents, parallel self-play, the Kaggle training notebook, and the evaluation/plotting code. See its own README for a file-by-file breakdown.
+* `Code/PyTorch/` — v2: vectorized NumPy game engine, PyTorch agents, parallel self-play, the Kaggle training notebook, and the evaluation/plotting code. See its own README for a file-by-file breakdown.
